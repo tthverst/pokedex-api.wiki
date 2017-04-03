@@ -1,8 +1,8 @@
-/users
+## /users
 
 GET: return a list of pokemons
 
-/users/:username
+## /users/:username
 
 GET
 
@@ -10,10 +10,10 @@ PATCH
 
 DELETE
 
-/users/:username/pokemons
+## /users/:username/pokemons
 
 GET
 
-/users/:username/pokemons/:pokemonID
+## /users/:username/pokemons/:pokemonID
 
 POST
