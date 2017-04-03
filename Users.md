@@ -1,15 +1,10 @@
 ## /users
-GET
-
+GET  
 ## /users/:username
-GET
-
-PATCH
-
-DELETE
-
+GET  
+PATCH  
+DELETE  
 ## /users/:username/pokemons
-GET
-
+GET  
 ## /users/:username/pokemons/:pokemonID
-POST
+POST  
