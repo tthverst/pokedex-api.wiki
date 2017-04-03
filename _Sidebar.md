@@ -1,4 +1,8 @@
 ### [[Home]]
+### [[Models]]
++ [[Pokemon]]
++ [[User]]
++ [[Location]]
 ### [[Routes]]
 + [[Pokemon]]
 + [[User]]
