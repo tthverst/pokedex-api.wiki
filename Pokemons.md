@@ -1,5 +1,6 @@
 ## /pokemons
-GET: return a list of pokemons
+GET
 
 ## /pokemons/:name
 GET
+DELETE
