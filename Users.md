@@ -1,5 +1,5 @@
 ## /users
-GET: return a list of pokemons
+GET
 
 ## /users/:username
 GET
