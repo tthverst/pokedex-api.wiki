@@ -1,14 +1,9 @@
 ## /locations
-GET
-
-POST
-
+GET  
+POST  
 ## /locations/:locationID
-GET
-
-PATCH
-
-DELETE
-
+GET  
+PATCH  
+DELETE  
 ## /locations/:locationID/pokemon
-GET
+GET  
