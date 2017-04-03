@@ -1,3 +1,3 @@
-* Home
-* Routes
+<Home>
+Routes
 * * Pokemon
