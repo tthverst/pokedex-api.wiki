@@ -6,7 +6,7 @@
 | height          | Number        | Required                    |
 | weight          | Number        | Required                    |
 | types           | [String]      | Required, Unique            |
-| [stats](#Stats) | Object        |                             |
+| [stats](#stats) | Object        |                             |
 | capture_rate    | Number        |                             |
 | flavour_text    | String        |                             |
 
