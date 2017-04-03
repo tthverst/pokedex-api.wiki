@@ -3,4 +3,5 @@ GET
 
 ## /pokemons/:name
 GET
+
 DELETE
