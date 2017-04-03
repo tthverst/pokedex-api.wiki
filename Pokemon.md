@@ -1,29 +1,14 @@
-`id: { type: Number, required: true, unique: true },
-
-name: { type: String, required: true, unique: true, lowercase: true },
-
-height: { type: Number, required: true },
-
-weight: { type: Number, required: true },
-
-types: { type: [String], required: true, lowercase: true },
-
-stats: {
-
-"hp": { type: Number, required: true },
-
-"attack": { type: Number, required: true },
-
-"defense": { type: Number, required: true },
-
-"special-attack": { type: Number, required: true },
-
-"special-defense": { type: Number, required: true },
-
- "speed": { type: Number, required: true }
-
-},
-
-capture_rate: { type: Number },
-
-flavour_text: { type: String }`
+* id: Number  
+* name: String  
+* height: Number  
+* weight: Number  
+* types: [String]  
+* stats:  
+  * hp: Number  
+  * attack: Number  
+  * defense: Number  
+  * special-attack: Number  
+  * special-defense: Number  
+  * speed: Number  
+* capture_rate: Number  
+* flavour_text: String  
