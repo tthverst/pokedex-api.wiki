@@ -5,7 +5,7 @@
 | name            | String        | Required, Unique, Lowercase |
 | height          | Number        | Required                    |
 | weight          | Number        | Required                    |
-| types           | [String]      | Required, Unique            |
+| types           | [String]      | Required, Unique, Lowercase |
 | [stats](#stats) | Object        |                             |
 | capture_rate    | Number        |                             |
 | flavour_text    | String        |                             |
