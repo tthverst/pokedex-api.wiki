@@ -1,1 +1,3 @@
-l-m
+* lat:  Number
+* lng:  Number
+* pokemon:  Number  
