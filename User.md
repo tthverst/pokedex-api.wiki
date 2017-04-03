@@ -1,11 +1,11 @@
 ## User
 | Field             | Type     | Default | Options  |
 |:------------------|:---------|:--------|:---------|
-| [local](#local)   | Object   |         |          |
-| [google](#google) | Object   |         |          |
-| [github](#github) | Object   |         |          |
+| [local](#local)   | Object   | -       | -        |
+| [google](#google) | Object   | -       | -        |
+| [github](#github) | Object   | -       | -        |
 | role              | String   | player  | Required |
-| pokemons          | [Number] |         |          |
+| pokemons          | [Number] | -       | -        |
 
 ## Local
 | Field    | Type   | Options                     |
