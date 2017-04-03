@@ -6,9 +6,9 @@
 | height          | Number   | Required                    |
 | weight          | Number   | Required                    |
 | types           | [String] | Required, Unique, Lowercase |
-| [stats](#stats) | Object   |                             |
-| capture_rate    | Number   |                             |
-| flavour_text    | String   |                             |
+| [stats](#stats) | Object   | -                           |
+| capture_rate    | Number   | -                           |
+| flavour_text    | String   | -                           |
 
 ## Stats
 | Field           | Type   | Options   |
