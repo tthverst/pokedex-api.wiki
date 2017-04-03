@@ -10,18 +10,6 @@
 | capture_rate    | Number        |                             |
 | flavour_text    | String        |                             |
 
-g
-
-g
-
-g
-
-g
-
-g
-
-g
-
 ## Stats
 | Field           | Type          | Options                     |
 | --------------- |:-------------:| :-------------------------- |
