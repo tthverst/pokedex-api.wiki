@@ -1,7 +1,5 @@
 ## /pokemons
-GET
-
+GET  
 ## /pokemons/:name
-GET
-
-DELETE
+GET  
+DELETE  
