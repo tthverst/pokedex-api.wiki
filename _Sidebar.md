@@ -7,4 +7,4 @@
 + [[Pokemons]]
 + [[Users]]
 + [[Locations]]
-### Tests
+### [[Tests]]
