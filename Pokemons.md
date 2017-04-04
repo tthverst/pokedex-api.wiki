@@ -1,5 +1,5 @@
 ## /pokemons
-| Method | Role needed | Returns          |
+| Method | Requirement | Returns          |
 |:-------|:------------|:-----------------|
 | GET    | -           | List of pokemons |
 
@@ -13,7 +13,7 @@
 | weigth       | /pokemons?filter=weigth       | List of pokemons with only the weigth       |
 
 ## /pokemons/:name
-| Method | Role needed              | Returns   |
-|:-------|:-------------------------|:----------|
-| GET    | -                        | A pokemon |
-| DELETE | Admin('delete pokemons') | A pokemon |
+| Method | Requirement                   | Returns   |
+|:-------|:------------------------------|:----------|
+| GET    | -                             | A pokemon |
+| DELETE | Admin role('delete pokemons') | A pokemon |
