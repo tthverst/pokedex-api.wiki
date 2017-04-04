@@ -31,6 +31,6 @@
 | POST   | -           | x-access-token | A list of caught pokemons |
 
 ## /users/authenticate
-| Method | Requirement        | Header         | Returns                   |
-|:-------|:-------------------|:---------------|:--------------------------|
-| POST   | username, password | x-access-token | A list of caught pokemons |
+| Method | Requirement        | Returns                   |
+|:-------|:-------------------|:--------------------------|
+| POST   | username, password | A list of caught pokemons |
