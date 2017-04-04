@@ -13,7 +13,7 @@
 | weigth       | /pokemons?filter=weigth       | List of pokemons with only the weigth       |
 
 ## /pokemons/:name
-| Method | Role needed | Returns   |
-|:-------|:------------|:----------|
-| GET    | -           | A pokemon |
-| DELETE | admin       | A pokemon |
+| Method | Role needed              | Returns   |
+|:-------|:-------------------------|:----------|
+| GET    | -                        | A pokemon |
+| DELETE | admin('delete pokemons') | A pokemon |
