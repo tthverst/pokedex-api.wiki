@@ -1,4 +1,5 @@
 ### [[Home]]
+### [[Getting Started]]
 ### [[Models]]
 + [[Pokemon]]
 + [[User]]
