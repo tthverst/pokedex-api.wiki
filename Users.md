@@ -18,4 +18,19 @@
 ## /users/:username/pokemons/:pokemonID
 | Method | Requirement                     | Returns                   |
 |:-------|:--------------------------------|:--------------------------|
-| POST   | Logged in username == :username | A list of caught pokemons | 
+| POST   | Logged in username == :username | A list of caught pokemons |
+
+## /users/app/:username/pokemons
+| Method | Requirement | Header         | Returns                   |
+|:-------|:------------|:---------------|:--------------------------|
+| GET    | -           | x-access-token | A list of caught pokemons |
+
+## /users/app/:username/pokemons/:pokemonID
+| Method | Requirement | Header         | Returns                   |
+|:-------|:------------|:---------------|:--------------------------|
+| POST   | -           | x-access-token | A list of caught pokemons |
+
+## /users/authenticate
+| Method | Requirement        | Header         | Returns                   |
+|:-------|:-------------------|:---------------|:--------------------------|
+| POST   | username, password | x-access-token | A list of caught pokemons |
