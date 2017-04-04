@@ -1,14 +1,14 @@
 ## /users
-| Method | Role needed              | Returns       |
-|:-------|:-------------------------|:--------------|
-| GET    | Admin('user management') | List of users |
+| Method | Requirement                   | Returns       |
+|:-------|:------------------------------|:--------------|
+| GET    | Admin role('user management') | List of users |
 
 ## /users/:username
-| Method | Role needed        | Returns |
-|:-------|:-------------------|:--------|
-| GET    | Admin('this user') | A user  |
-| PATCH  | Admin('this user') | -       |
-| DELETE | Admin('this user') | -       |
+| Method | Requirement                     | Returns |
+|:-------|:--------------------------------|:--------|
+| GET    | Logged in username == :username | A user  |
+| PATCH  | Logged in username == :username | -       |
+| DELETE | Logged in username == :username | -       |
 
 ## /users/:username/pokemons
 GET  
