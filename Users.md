@@ -11,7 +11,11 @@
 | DELETE | Logged in username == :username | -       |
 
 ## /users/:username/pokemons
-GET  
+| Method | Requirement                     | Returns                   |
+|:-------|:--------------------------------|:--------------------------|
+| GET    | Logged in username == :username | A list of caught pokemons |
 
 ## /users/:username/pokemons/:pokemonID
-POST  
+| Method | Requirement                     | Returns                   |
+|:-------|:--------------------------------|:--------------------------|
+| POST   | Logged in username == :username | A list of caught pokemons | 
