@@ -16,4 +16,4 @@
 | Method | Role needed              | Returns   |
 |:-------|:-------------------------|:----------|
 | GET    | -                        | A pokemon |
-| DELETE | admin('delete pokemons') | A pokemon |
+| DELETE | Admin('delete pokemons') | A pokemon |
