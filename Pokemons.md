@@ -3,7 +3,7 @@
 |:----------------|:---------|:-----------------|
 | GET             | -        | List of pokemons |
 
-## /pokemons filters
+## Filters
 | Filter | URL                   | Returns                                   |
 |:-----  |:--------------------- |:------------------------------------------|
 | name   | /pokemons?filter=name | List of pokemons with only the field name |
