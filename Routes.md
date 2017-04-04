@@ -1,3 +1,3 @@
-+ [[Pokemon]]
-+ [[User]]
-+ [[Location]]
++ [[Pokemons]]
++ [[Users]]
++ [[Locations]]
