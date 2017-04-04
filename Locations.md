@@ -4,8 +4,10 @@
 | GET    | Admin role('location management') | List of locations |
 | POST   | Admin role('location management') | -                 |
 ## /locations/:locationID
-GET  
-PATCH  
-DELETE  
+| Method | Requirement                       | Returns           |
+|:-------|:----------------------------------|:------------------|
+| GET    | Admin role('location management') | A location |
+| PATCH  | Admin role('location management') | -                 |
+| DELETE | Admin role('location management') | -                 |  
 ## /locations/:locationID/pokemon
 GET  
