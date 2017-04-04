@@ -4,9 +4,9 @@
 | GET             | -        | List of pokemons |
 
 ## /pokemons filters
-| Filter | Returns                                   |
-|:-----  |:------------------------------------------|
-| name   | List of pokemons with only the field name |
+| Filter | URL                   | Returns                                   |
+|:-----  |:--------------------- |:------------------------------------------|
+| name   | /pokemons?filter=name | List of pokemons with only the field name |
 
 ## /pokemons/:name
 GET  
